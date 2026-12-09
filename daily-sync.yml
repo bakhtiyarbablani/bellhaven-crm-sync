@@ -1,0 +1,29 @@
+# Alternative to cron: GitHub runs the pipeline daily and saves state.db back to the repo,
+# so decisions survive between runs. Add your token as a repo secret named BELLHAVEN_TOKEN.
+name: Bellhaven daily sync
+on:
+  schedule:
+    - cron: "0 6 * * *"   # 06:00 UTC every day
+  workflow_dispatch: {}    # also lets you run it by hand
+permissions:
+  contents: write
+concurrency: bellhaven-sync  # never two runs at once
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python run_pipeline.py
+        env:
+          BELLHAVEN_TOKEN: ${{ secrets.BELLHAVEN_TOKEN }}
+      - name: Save the decision history
+        run: |
+          git config user.name "bellhaven-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state.db output/
+          git commit -m "Daily sync $(date -u +%F)" || echo "No changes"
+          git push

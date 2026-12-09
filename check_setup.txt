@@ -1,0 +1,82 @@
+== API ==
+GET, POST  /api/v1/accounts
+GET, PATCH  /api/v1/accounts/{account_id}
+GET, POST  /api/v1/contacts
+GET, PATCH  /api/v1/contacts/{contact_id}
+GET  /api/v1/me
+update method: PATCH
+
+== CRM == 121 accounts read
+field mapping: {"id": "account_id", "name": "name", "street": "billing_street", "city": "billing_city", "state": "billing_state", "zip": "billing_zip", "care": "care_type", "parent": "parent_id", "status": "status", "note": "note", "dup": "duplicate_of_account", "chow": "chow_current_account", "revenue": "lifetime_revenue", "ar": "outstanding_ar"}
+first account:
+{
+  "account_id": "001UXEM0PCSUVRAYPF",
+  "name": "Amberly Care Center",
+  "parent_id": "00139TNDS8HNLUZ5A6",
+  "parent_name": "Stonebridge Eldercare (Parent Account)",
+  "billing_street": "9320 Cherry Blvd",
+  "billing_city": "Grand Rapids",
+  "billing_state": "MI",
+  "billing_zip": "49503",
+  "care_type": "Skilled Nursing",
+  "status": "Active",
+  "phone": "(734) 611-4393",
+  "lifetime_revenue": 0,
+  "outstanding_ar": 0,
+  "chow_current_account": "",
+  "duplicate_of_account": "",
+  "note": "",
+  "created_by_candidate": false,
+  "updated_at": "2026-12-08 23:35:52Z"
+}
+
+== Website ==
+visited 41 pages, found 35 locations
+  page: https://analyst-assessment-production.up.railway.app/
+  page: https://analyst-assessment-production.up.railway.app/communities
+  page: https://analyst-assessment-production.up.railway.app/about
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-meadows-of-findlay
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-maplewood
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-new-carlisle
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-wooster
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-terrace-of-akron
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-saline
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-goshen
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-meadville
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-defiance
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-woods-of-toledo
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-marion
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kalamazoo
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-court-of-altoona
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-rehabilitation-nursing-of-grove-city
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-at-sycamore-ridge
+  page: https://analyst-assessment-production.up.railway.app/communities/the-arbors-at-bellhaven-dayton
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-healthcare-centre-of-ashland
+  page: https://analyst-assessment-production.up.railway.app/communities?page=2
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-port-clinton
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-shores-of-erie
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-kettering
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-gardens-of-monroe
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-tiffin
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-marietta
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-crossings-of-lima
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-zanesville
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-chagrin-falls
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-willow-creek
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-ashtabula
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-owosso
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-portsmouth
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-batavia
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-at-union-square
+  page: https://analyst-assessment-production.up.railway.app/communities/bellhaven-of-carlisle
+  page: https://analyst-assessment-production.up.railway.app/communities?page=1
+  page: https://analyst-assessment-production.up.railway.app/communities?page=3
+  page: https://analyst-assessment-production.up.railway.app/communities/amberly-manor
+  Bellhaven Meadows of Findlay | 1800 N Blanchard St | Findlay, OH 45840 | Assisted Living, Memory Care
+  Bellhaven of Maplewood | 210 Orchard Lane | Maplewood, OH 44280 | Assisted Living
+  Bellhaven of New Carlisle | 875 Elm Street | New Carlisle, OH 45344 | Skilled Nursing
+  Bellhaven of Wooster | 2301 Cleveland Road | Wooster, OH 44691 | Skilled Nursing
+  Bellhaven Terrace of Akron | 55 Ridgewood Avenue | Akron, OH 44313 | Assisted Living
+  Bellhaven of Saline | 980 W Michigan Ave | Saline, MI 48176 | Skilled Nursing
+  Bellhaven of Goshen | 1610 College Ave | Goshen, IN 46526 | Assisted Living
+  Bellhaven of Meadville | 341 Chestnut St | Meadville, PA 16335 | Skilled Nursing
